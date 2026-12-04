@@ -537,16 +537,13 @@ def assign_task():
             (%s, %s, %s, %s, %s, CURDATE())
         """
 
-        cursor.execute(
-        query,
-        (
+        cursor.execute(query, (
             student_id,
             task_id,
             submission_status,
             marks_obtained,
             remarks
-        )  
-    )
+        ))
         connection.commit()
 
         return redirect('/student_task')
