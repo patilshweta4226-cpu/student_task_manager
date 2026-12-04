@@ -503,7 +503,7 @@ def assign_task():
      # check user login
     if 'user_id' not in session:
         
-                  return redirect('/login')
+        return redirect('/login')
               
 
     #create database connection
@@ -546,7 +546,7 @@ def assign_task():
         ))
         connection.commit()
 
-        return redirect('/student_task')
+        return redirect('/student_tasks')
 
     
     # FETCH STUDENTS
