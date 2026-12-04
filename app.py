@@ -10,6 +10,9 @@ app.secret_key = 'student_task_manager'
 #Dashboard (Home page)
 @app.route('/')
 def home():
+    if 'user_id' not in session:
+          return redirect('/login')
+    
     #create database connection
     connection = get_database_connection()
 
