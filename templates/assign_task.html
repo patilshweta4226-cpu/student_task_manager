@@ -50,14 +50,12 @@
 
             {% for task in tasks %}
 
-                 <option
-                 value="{{ task.task_name}}"
+                <select name="task_id" class="form-control"
                 >
-                  {{task.task_name }}
-                </option>
-
-                {% endfor %}
-            </select>
+                    <option value="?">
+                    Select Task
+                    </option>
+                </select>
         
         </div>
 
